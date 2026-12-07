@@ -7,6 +7,7 @@ A web app for planning your day. You write your tasks, organize them by category
 ## Features (planned)
 
 **Task management**
+
 - Create, edit and delete tasks
 - Categories with colors (Study, Work, Personal, ...)
 - Priority, due date, time estimate and status (To do / Doing / Done)
@@ -14,6 +15,7 @@ A web app for planning your day. You write your tasks, organize them by category
 - Kanban board view
 
 **Smart assistant** (written from scratch: it runs offline and uses no paid AI services)
+
 - **Quick capture:** type `Finish OS report by Thursday 5pm #study !high ~2h` and the task is created with its category, priority, due date and time estimate.
 - **Priority score:** ranks tasks by how urgent and how important they are.
 - **Plan my day:** tell it how many hours you have and it builds a schedule from your most important tasks.
@@ -24,11 +26,11 @@ The assistant only suggests changes. Nothing is saved until you click **Confirm*
 
 ## Tech stack
 
-| Layer | Technology |
-|---|---|
-| Frontend | React + Vite |
-| Backend | Python, FastAPI |
-| Database | SQLite (development), PostgreSQL (production) |
+| Layer           | Technology                                                                  |
+| --------------- | --------------------------------------------------------------------------- |
+| Frontend        | React + Vite                                                                |
+| Backend         | Python, FastAPI                                                             |
+| Database        | SQLite (development), PostgreSQL (production)                               |
 | Smart assistant | Python: rule-based parsing, scoring and scheduling algorithms, scikit-learn |
 
 ## Architecture
@@ -57,9 +59,7 @@ Requirements: Python 3.14+, Node.js (LTS), Git.
 
 ## Why I built this
 
-_To be written._
-<!-- Your task: replace the line above with 2-3 sentences in your own words.
-     Why did you want this app, and what do you want to learn by building it? -->
+I'm building this app as a hands-on learning project. I want real experience with React and Python, and to see how a frontend, a backend and an SQL database work together in one complete app. I'm also interested in AI, so instead of paying for an AI service, I'm writing the smart assistant myself to understand how features like this actually work.
 
 ## License
 
